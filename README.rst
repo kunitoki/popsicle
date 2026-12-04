@@ -1,15 +1,14 @@
-.. raw:: html
+=========================================================
+🚨 PROJECT DISCONTINUED — DEVELOPMENT MOVED TO YUP!
+=========================================================
 
-   <div style="background-color:#ffecec; border:1px solid #f5aca6; border-left:6px solid #d32f2f; padding:16px; margin:16px 0; color:#b71c1c;">
-     <strong style="font-size:1.1em;">⚠ PROJECT DISCONTINUED</strong>
-     <p>
-       POPSICLE has been discontinued and is no longer actively maintained.
-       Development has moved to its successor project,
-       <a href="https://github.com/kunitoki/yup"><strong>YUP!</strong></a>.
-     </p>
-     <p>Please use YUP! for all new development.</p>
-   </div>
+**POPSICLE is no longer maintained.**
 
+Development has moved to **YUP!**, its successor project.
+
+➡️  https://github.com/kunitoki/yup
+
+===================================================
 
 .. image:: popsicle.jpg
     :alt: Popsicle: Python integration for JUCE with pybind11.
